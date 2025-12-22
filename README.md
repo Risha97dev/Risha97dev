@@ -11,8 +11,6 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/Risha97dev](https://github.com/Risha97dev)
 
-- 📝 I regularly write articles on [I plan to write articles on web development](I plan to write articles on web development)
-
 - 💬 Ask me about **MERN Stack, Flask, and Python basics**
 
 - 📫 How to reach me **vtfrisha23@gmail.com**
